@@ -10,7 +10,7 @@ CREATE TABLE patients (
 );
 
 CREATE TABLE admissions (
-    admission_id       BIGSERIAL PRIMARY KEY,
+    admission_id       BIGINT AUTO_INCREMENT PRIMARY KEY,
     patient_id         VARCHAR(32) NOT NULL REFERENCES patients(patient_id),
     service_id         INT NOT NULL REFERENCES services(service_id),
     arrival_date       DATE NOT NULL,
@@ -47,8 +47,11 @@ CREATE TABLE weekly_service_metrics (
 );
 
 CREATE TABLE service_events (
-    event_id          BIGSERIAL PRIMARY KEY,
+    event_id          BIGINT AUTO_INCREMENT PRIMARY KEY,
     service_id        INT NOT NULL REFERENCES services(service_id),
     week_number       INT NOT NULL CHECK (week_number > 0),
     event_description VARCHAR(255) NOT NULL
 );
+
+
+SHOW TABLES;
