@@ -25,17 +25,15 @@ CREATE TABLE products (
 
 -- 3. Product pricing history table (discount_percentage omitted as a derived metric)
 CREATE TABLE product_pricing (
-    pricing_id BIGINT PRIMARY KEY,
+    pricing_id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     product_id VARCHAR(50) NOT NULL,
-    actual_price NUMERIC(12, 2) NOT NULL CHECK (actual_price >= 0),
-    discounted_price NUMERIC(12, 2) NOT NULL CHECK (discounted_price >= 0),
+    actual_price DECIMAL(12, 2) NOT NULL,
+    discounted_price DECIMAL(12, 2) NOT NULL,
     effective_date TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     CONSTRAINT fk_pricing_product
         FOREIGN KEY (product_id)
         REFERENCES products (product_id)
-        ON DELETE CASCADE,
-    CONSTRAINT chk_discounted_lte_actual
-        CHECK (discounted_price <= actual_price)
+        ON DELETE CASCADE
 );
 
 -- 4. Users table
@@ -60,12 +58,5 @@ CREATE TABLE reviews (
         REFERENCES users (user_id)
         ON DELETE CASCADE
 );
-
--- Indexes on foreign keys for faster joins and lookups
-CREATE INDEX idx_categories_parent_id ON categories (parent_category_id);
-CREATE INDEX idx_products_category_id ON products (category_id);
-CREATE INDEX idx_pricing_product_id ON product_pricing (product_id);
-CREATE INDEX idx_reviews_product_id ON reviews (product_id);
-CREATE INDEX idx_reviews_user_id ON reviews (user_id);
 
 SHOW TABLES;
