@@ -1,0 +1,54 @@
+customer_id,first_name,last_name,email,phone,country,city,signup_date,loyalty_tier,marketing_opt_in
+1,Ashley,Mora,ashley.mora1@example.com,+1-502-555-0101,Canada,Calgary,2023-10-16,none,True
+2,Michelle,Williams,michelle.williams2@example.com,,Spain,Barcelona,2021-07-16,none,False
+3,Yesenia,White,yesenia.white3@example.com,,New Zealand,Hamilton,2021-11-18,silver,False
+4,Ann,Mccormick,ann.mccormick4@example.com,+1-494-555-0127,Canada,Calgary,2023-06-15,none,True
+5,Jennifer,Estes,jennifer.estes5@example.com,,France,Lyon,2023-11-25,none,True
+6,Beth,Leonard,beth.leonard6@example.com,+1-888-555-0133,Canada,Vancouver,2023-02-27,none,True
+7,Richard,Brooks,richard.brooks7@example.com,+44 7700 900904,United Kingdom,Leeds,2022-05-20,none,True
+8,Cheryl,Kramer,cheryl.kramer8@example.com,,Germany,Frankfurt,2023-06-14,silver,True
+9,Kelsey,Martin,kelsey.martin9@example.com,+61 491 570 414,Australia,Sydney,2021-11-01,none,False
+10,Lisa,Rhodes,lisa.rhodes10@example.com,,Netherlands,Rotterdam,2023-03-01,none,True
+11,Daniel,Kaiser,daniel.kaiser11@example.com,+1-732-555-0126,United States,Seattle,2023-12-24,none,False
+12,Lisa,Mcpherson,lisa.mcpherson12@example.com,,Netherlands,Utrecht,2023-12-05,none,False
+13,Melvin,Williams,melvin.williams13@example.com,+1-744-555-0167,United States,Chicago,2021-07-13,none,True
+14,Lauren,Robinson,lauren.robinson14@example.com,+61 491 570 686,Australia,Sydney,2021-12-23,none,True
+15,Brandon,Dean,brandon.dean15@example.com,+1-608-555-0192,United States,Los Angeles,2023-01-09,silver,True
+16,Blake,Rogers,blake.rogers16@example.com,+1-557-555-0146,United States,Chicago,2022-04-13,silver,False
+17,Marcus,Harvey,marcus.harvey17@example.com,+1-855-555-0184,United States,Los Angeles,2023-01-06,platinum,False
+18,Marvin,Blackburn,marvin.blackburn18@example.com,+1-805-555-0138,United States,Houston,2023-11-08,none,True
+19,Laura,Lambert,laura.lambert19@example.com,+61 491 570 349,Australia,Melbourne,2023-02-24,silver,False
+20,Steven,Boyer,steven.boyer20@example.com,+44 7700 900469,United Kingdom,Glasgow,2023-08-24,none,True
+21,Christopher,Wood,christopher.wood21@example.com,+1-379-555-0140,United States,Chicago,2022-05-15,platinum,True
+22,Miranda,Dyer,miranda.dyer22@example.com,,Spain,Madrid,2023-09-13,silver,False
+23,Brittany,Houston,brittany.houston23@example.com,,Germany,Berlin,2023-07-29,none,True
+24,Tanya,Cole,tanya.cole24@example.com,+353 20 914 4910,Ireland,Cork,2022-07-30,silver,False
+25,Daniel,Stanley,daniel.stanley25@example.com,+1-431-555-0128,United States,Los Angeles,2023-02-15,none,True
+26,Carol,Brooks,carol.brooks26@example.com,,Germany,Cologne,2022-05-19,none,True
+27,Matthew,Mcdonald,matthew.mcdonald27@example.com,+1-283-555-0158,United States,Los Angeles,2022-08-15,silver,False
+28,Michelle,Hudson,michelle.hudson28@example.com,,Spain,Barcelona,2022-11-20,none,True
+29,Edward,Edwards,edward.edwards29@example.com,+1-631-555-0150,United States,Chicago,2022-03-24,none,False
+30,Bobby,Elliott,bobby.elliott30@example.com,+1-873-555-0122,United States,New York,2022-11-14,none,False
+31,Jesse,Barron,jesse.barron31@example.com,+1-387-555-0184,United States,Seattle,2023-09-16,none,False
+32,Valerie,Raymond,valerie.raymond32@example.com,,New Zealand,Wellington,2023-11-08,none,True
+33,John,Russell,john.russell33@example.com,+1-525-555-0156,United States,Houston,2022-06-20,none,True
+34,Brian,Stephens,brian.stephens34@example.com,+1-254-555-0134,United States,Houston,2022-10-27,none,True
+35,Jason,Lowe,jason.lowe35@example.com,+1-710-555-0122,United States,Houston,2023-02-28,none,True
+36,Brian,Ramsey,brian.ramsey36@example.com,+1-998-555-0192,United States,New York,2023-04-14,none,False
+37,Richard,Nguyen,richard.nguyen37@example.com,+44 7700 900054,United Kingdom,London,2022-04-04,gold,False
+38,Tiffany,Miller,tiffany.miller38@example.com,+353 20 914 4743,Ireland,Cork,2021-08-18,none,False
+39,Raymond,Johnson,raymond.johnson39@example.com,+44 7700 900165,United Kingdom,Glasgow,2021-06-27,platinum,False
+40,Emily,Miller,emily.miller40@example.com,,Germany,Berlin,2021-08-21,none,True
+41,Austin,Guzman,austin.guzman41@example.com,+1-628-555-0143,United States,Houston,2022-12-20,none,True
+42,Donna,Torres,donna.torres42@example.com,,Germany,Munich,2022-03-16,none,False
+43,John,Miller,john.miller43@example.com,+1-599-555-0105,United States,Seattle,2021-08-15,none,True
+44,Frank,Diaz,frank.diaz44@example.com,+1-970-555-0123,United States,Houston,2022-05-11,gold,False
+45,Tiffany,Franklin,tiffany.franklin45@example.com,+353 20 918 6580,Ireland,Cork,2022-12-26,none,False
+46,Angela,Johnson,angela.johnson46@example.com,+1-422-555-0118,Canada,Toronto,2021-06-25,none,False
+47,Jeffrey,Johnston,jeffrey.johnston47@example.com,+1-639-555-0169,United States,Los Angeles,2022-11-25,none,True
+48,Andrea,Bass,andrea.bass48@example.com,+1-950-555-0116,Canada,Toronto,2023-07-26,none,True
+49,Allison,Johnson,allison.johnson49@example.com,+1-812-555-0162,Canada,Toronto,2021-06-25,none,False
+50,Christopher,Morrow,christopher.morrow50@example.com,+1-868-555-0171,United States,Los Angeles,2023-07-17,none,False
+51,Jaime,Taylor,jaime.taylor51@example.com,+1-357-555-0102,United States,Los Angeles,2021-10-09,none,False
+52,Victoria,Martinez,victoria.martinez52@example.com,,New Zealand,Wellington,2021-09-28,silver,True
+53,Jacqueline,Lee,jacqueline.lee53@example.com,,France,Lyon,2021-11-27,none,True

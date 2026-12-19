@@ -1,0 +1,21 @@
+product_id,sku,product_name,category,brand,unit_price,unit_cost,weight_kg,is_active,created_at
+1,OUT-00001,Glacier Daypack (Slate),Backpacks,Ironwood Trail,162.51,81.03,0.28,True,2023-10-23
+2,OUT-00002,Vertex Softshell Pant (Moss),Apparel,Wildhaven,258.10,127.51,4.24,True,2022-03-04
+3,OUT-00003,Nomad Down Sleeping Bag (Ember),Sleeping Bags,Ironwood Trail,209.09,118.81,2.66,True,2023-12-14
+4,OUT-00004,Tundra Ultralight Tent (Cobalt),Tents,Wildhaven,298.05,185.83,3.13,True,2021-12-27
+5,OUT-00005,Tundra Hydration Pack (Ember),Backpacks,Ironwood Trail,65.59,26.62,3.16,True,2021-01-22
+6,OUT-00006,Ridge Climbing Helmet (Slate),Climbing,Ravenridge,170.80,85.91,1.65,True,2021-01-30
+7,OUT-00007,Horizon GPS Watch (Slate),Navigation,Ironwood Trail,257.36,180.10,2.59,True,2021-07-22
+8,OUT-00008,Canyon Titanium Cookset (Moss),Cooking,Ironwood Trail,35.88,17.45,0.61,True,2023-02-15
+9,OUT-00009,Canyon 45L Backpack (Ember),Backpacks,Ironwood Trail,134.79,73.33,2.98,True,2021-03-15
+10,OUT-00010,Nomad Camp Lantern (Graphite),Lighting,Stonebrook,15.30,5.43,3.24,True,2023-02-28
+11,OUT-00011,Horizon Gaiters (Slate),Accessories,Kestrel & Co,30.99,18.30,3.33,True,2022-12-20
+12,OUT-00012,Solstice Water Bottle (Ember),Accessories,Halden,18.59,9.64,4.76,True,2022-08-28
+13,OUT-00013,Basecamp Family Dome Tent (Cobalt),Tents,Halden,742.14,433.36,1.19,True,2023-08-23
+14,OUT-00014,Tundra Handheld GPS (Moss),Navigation,Fernhollow,131.60,76.82,0.27,True,2023-09-17
+15,OUT-00015,Summit Carabiner Set (Ember),Climbing,Ironwood Trail,39.62,17.21,1.50,True,2022-01-18
+16,OUT-00016,Canyon Fleece Pullover (Slate),Apparel,Kestrel & Co,77.15,52.39,2.42,True,2022-03-02
+17,OUT-00017,Tundra Water Filter (Graphite),Cooking,Ravenridge,62.79,27.10,3.05,True,2023-03-25
+18,OUT-00018,Basecamp Down Sleeping Bag (Sand),Sleeping Bags,Cairnworks,587.12,263.50,0.52,True,2022-02-04
+19,OUT-00019,Basecamp Hiking Boot (Slate),Footwear,Tarn Outfitters,69.73,25.08,3.78,True,2022-03-28
+20,OUT-00020,Canyon Rain Jacket (Graphite),Apparel,Ironwood Trail,35.46,20.79,4.63,True,2022-09-13
