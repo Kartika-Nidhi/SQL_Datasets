@@ -1,0 +1,238 @@
+country,continent,region,subregion,hemisphere,country_population,country_gdp_per_capita_usd,airports_in_country
+Afghanistan,Asia,Asia,Southern Asia,Northern,43844111.0,416.87,22
+Albania,Europe,Europe,Southeast Europe,Northern,2349580.0,12998.15,5
+Algeria,Africa,Africa,Northern Africa,Northern,47435312.0,6051.0,44
+American Samoa,Oceania,Oceania,Polynesia,Southern,46029.0,18017.46,2
+Angola,Africa,Africa,Middle Africa,Southern,39040039.0,3129.48,25
+Anguilla,Americas,Americas,Caribbean,Northern,,,1
+Antarctica,Antarctic,Antarctic,,Southern,,,7
+Antigua and Barbuda,Americas,Americas,Caribbean,Northern,94209.0,24819.25,2
+Argentina,Americas,Americas,South America,Southern,45851378.0,14898.09,96
+Armenia,Asia,Asia,Western Asia,Northern,3086700.0,9474.02,5
+Aruba,Americas,Americas,Caribbean,Northern,108785.0,38590.57,1
+Australia,Oceania,Oceania,Australia and New Zealand,Southern,27614411.0,65129.72,334
+Austria,Europe,Europe,Central Europe,Northern,9208163.0,62930.04,20
+Azerbaijan,Asia,Asia,Western Asia,Northern,10246996.0,7410.72,8
+Bahamas,Americas,Americas,Caribbean,Northern,403033.0,39455.45,34
+Bahrain,Asia,Asia,Western Asia,Northern,1600366.0,30596.58,2
+Bangladesh,Asia,Asia,Southern Asia,Northern,175686899.0,2597.34,10
+Barbados,Americas,Americas,Caribbean,Northern,282623.0,28364.82,1
+Belarus,Europe,Europe,Eastern Europe,Northern,9085991.0,10279.25,12
+Belgium,Europe,Europe,Western Europe,Northern,11941781.0,60750.27,24
+Belize,Americas,Americas,Central America,Northern,422924.0,7865.48,3
+Benin,Africa,Africa,Western Africa,Northern,14814460.0,1658.27,3
+Bermuda,Americas,Americas,North America,Northern,64555.0,142250.43,1
+Bhutan,Asia,Asia,Southern Asia,Northern,796682.0,4492.78,3
+Bolivia,Americas,Americas,South America,Southern,12581843.0,5147.81,24
+Bosnia and Herzegovina,Europe,Europe,Southeast Europe,Northern,3140095.0,10381.85,4
+Botswana,Africa,Africa,Southern Africa,Southern,2562122.0,7778.12,16
+Brazil,Americas,Americas,South America,Southern,212812405.0,10713.29,264
+British Indian Ocean Territory,Africa,Africa,Eastern Africa,Southern,,,1
+British Virgin Islands,Americas,Americas,Caribbean,Northern,39732.0,,3
+Brunei,Asia,Asia,South-Eastern Asia,Northern,466330.0,32234.64,2
+Bulgaria,Europe,Europe,Southeast Europe,Northern,6433302.0,20328.17,13
+Burkina Faso,Africa,Africa,Western Africa,Northern,24074580.0,1147.57,2
+Burma,,,,Northern,,,43
+Burundi,Africa,Africa,Eastern Africa,Southern,14390003.0,233.82,2
+Cambodia,Asia,Asia,South-Eastern Asia,Northern,17847982.0,2872.43,9
+Cameroon,Africa,Africa,Middle Africa,Northern,29879337.0,1972.38,10
+Canada,Americas,Americas,North America,Northern,41651653.0,55697.66,430
+Cape Verde,Africa,Africa,Western Africa,Northern,527326.0,5796.47,7
+Cayman Islands,Americas,Americas,Caribbean,Northern,75844.0,104292.9,3
+Central African Republic,Africa,Africa,Middle Africa,Northern,5513282.0,556.13,2
+Chad,Africa,Africa,Middle Africa,Northern,21003705.0,1022.34,6
+Chile,Americas,Americas,South America,Southern,19859921.0,17994.59,46
+China,Asia,Asia,Eastern Asia,Northern,1406585000.0,13861.97,241
+Christmas Island,Oceania,Oceania,Australia and New Zealand,Southern,,,1
+Cocos (Keeling) Islands,Oceania,Oceania,Australia and New Zealand,Southern,,,1
+Colombia,Americas,Americas,South America,Northern,53425635.0,8561.62,75
+Comoros,Africa,Africa,Eastern Africa,Southern,882847.0,2055.76,4
+Congo (Brazzaville),,,,Southern,,,5
+Congo (Kinshasa),,,,Southern,,,44
+Cook Islands,Oceania,Oceania,Polynesia,Southern,,,8
+Costa Rica,Americas,Americas,Central America,Northern,5152950.0,19970.1,31
+Cote d'Ivoire,,,,Northern,,,8
+Croatia,Europe,Europe,Southeast Europe,Northern,3876200.0,27103.91,14
+Cuba,Americas,Americas,Caribbean,Northern,10937203.0,9605.28,32
+Cyprus,Europe,Europe,Southern Europe,Northern,1370754.0,41783.09,5
+Czech Republic,,,,Northern,,,24
+Denmark,Europe,Europe,Northern Europe,Northern,6009169.0,76970.15,31
+Djibouti,Africa,Africa,Eastern Africa,Northern,1184076.0,3905.61,3
+Dominica,Americas,Americas,Caribbean,Northern,65871.0,10989.04,2
+Dominican Republic,Americas,Americas,Caribbean,Northern,11520487.0,11059.21,14
+East Timor,,,,Southern,,,3
+Ecuador,Americas,Americas,South America,Southern,18289896.0,7125.28,36
+Egypt,Africa,Africa,Northern Africa,Northern,118365995.0,3085.81,24
+El Salvador,Americas,Americas,Central America,Northern,6365503.0,5766.73,3
+Equatorial Guinea,Africa,Africa,Middle Africa,Northern,1938431.0,6615.25,3
+Eritrea,Africa,Africa,Eastern Africa,Northern,3607003.0,,3
+Estonia,Europe,Europe,Northern Europe,Northern,1366475.0,34417.63,9
+Ethiopia,Africa,Africa,Eastern Africa,Northern,135472051.0,932.73,29
+Falkland Islands,Americas,Americas,South America,Southern,,,2
+Faroe Islands,Europe,Europe,Northern Europe,Northern,54900.0,74175.28,7
+Fiji,Oceania,Oceania,Melanesia,Southern,933154.0,6642.0,19
+Finland,Europe,Europe,Northern Europe,Northern,5646436.0,56148.58,51
+France,Europe,Europe,Western Europe,Northern,68720337.0,48985.73,217
+French Guiana,Americas,Americas,South America,Northern,,,6
+French Polynesia,Oceania,Oceania,Polynesia,Southern,282465.0,22439.88,44
+Gabon,Africa,Africa,Middle Africa,Northern,2593130.0,8263.03,13
+Gambia,Africa,Africa,Western Africa,Northern,2822093.0,919.06,1
+Georgia,Asia,Asia,Western Asia,Northern,3935766.0,9691.53,5
+Germany,Europe,Europe,Western Europe,Northern,83491249.0,60496.44,249
+Ghana,Africa,Africa,Western Africa,Northern,35064272.0,3257.16,6
+Gibraltar,Europe,Europe,Southern Europe,Northern,40126.0,,1
+Greece,Europe,Europe,Southern Europe,Northern,10413962.0,26948.01,55
+Greenland,Americas,Americas,North America,Northern,56831.0,58498.97,56
+Grenada,Americas,Americas,Caribbean,Northern,117303.0,12106.88,1
+Guadeloupe,Americas,Americas,Caribbean,Northern,,,7
+Guam,Oceania,Oceania,Micronesia,Northern,168999.0,41833.15,2
+Guatemala,Americas,Americas,Central America,Northern,18687881.0,6598.18,10
+Guernsey,Europe,Europe,Northern Europe,Northern,,,2
+Guinea,Africa,Africa,Western Africa,Northern,15099727.0,1877.25,8
+Guinea-Bissau,Africa,Africa,Western Africa,Northern,2249515.0,1123.77,3
+Guyana,Americas,Americas,South America,Northern,835986.0,32413.79,13
+Haiti,Americas,Americas,Caribbean,Northern,11906095.0,2694.19,6
+Honduras,Americas,Americas,Central America,Northern,11005850.0,3598.21,12
+Hong Kong,Asia,Asia,Eastern Asia,Northern,7498900.0,56983.07,3
+Hungary,Europe,Europe,Central Europe,Northern,9514251.0,25907.47,16
+Iceland,Europe,Europe,Northern Europe,Northern,392404.0,98323.49,22
+India,Asia,Asia,Southern Asia,Northern,1463865525.0,2702.48,148
+Indonesia,Asia,Asia,South-Eastern Asia,Southern,285721236.0,5059.63,145
+Iran,Asia,Asia,Southern Asia,Northern,92417681.0,3924.38,82
+Iraq,Asia,Asia,Western Asia,Northern,47020774.0,5409.68,16
+Ireland,Europe,Europe,Northern Europe,Northern,5484367.0,131592.46,17
+Isle of Man,Europe,Europe,Northern Europe,Northern,84118.0,90015.21,1
+Israel,Asia,Asia,Western Asia,Northern,10122800.0,60336.85,17
+Italy,Europe,Europe,Southern Europe,Northern,58915656.0,43308.64,83
+Jamaica,Americas,Americas,Caribbean,Northern,2837077.0,8002.92,6
+Japan,Asia,Asia,Eastern Asia,Northern,123366734.0,35951.05,123
+Jersey,Europe,Europe,Northern Europe,Northern,,,1
+Johnston Atoll,,,,Northern,,,1
+Jordan,Asia,Asia,Western Asia,Northern,11520684.0,5347.78,6
+Kazakhstan,Asia,Asia,Central Asia,Northern,20843754.0,14692.13,26
+Kenya,Africa,Africa,Eastern Africa,Southern,57532493.0,2362.86,35
+Kiribati,Oceania,Oceania,Micronesia,Northern,136488.0,2558.67,18
+Kuwait,Asia,Asia,Western Asia,Northern,4865298.0,32312.31,3
+Kyrgyzstan,Asia,Asia,Central Asia,Northern,7343064.0,3080.97,9
+Laos,Asia,Asia,South-Eastern Asia,Northern,7873046.0,2324.76,14
+Latvia,Europe,Europe,Northern Europe,Northern,1847785.0,26311.97,7
+Lebanon,Asia,Asia,Western Asia,Northern,5849421.0,4473.27,3
+Lesotho,Africa,Africa,Southern Africa,Southern,2363325.0,1088.96,3
+Liberia,Africa,Africa,Western Africa,Northern,5731206.0,915.33,3
+Libya,Africa,Africa,Northern Africa,Northern,7458555.0,6448.82,18
+Lithuania,Europe,Europe,Northern Europe,Northern,2888774.0,32958.67,10
+Luxembourg,Europe,Europe,Western Europe,Northern,686970.0,147252.18,1
+Macau,Asia,Asia,Eastern Asia,Northern,685900.0,75901.75,1
+Macedonia,,,,Northern,,,2
+Madagascar,Africa,Africa,Eastern Africa,Southern,32740678.0,599.27,43
+Malawi,Africa,Africa,Eastern Africa,Southern,22216120.0,671.51,10
+Malaysia,Asia,Asia,South-Eastern Asia,Northern,35977838.0,13124.56,40
+Maldives,Asia,Asia,Southern Asia,Northern,529676.0,14614.72,11
+Mali,Africa,Africa,Western Africa,Northern,25198821.0,1193.28,9
+Malta,Europe,Europe,Southern Europe,Northern,579704.0,47906.9,2
+Marshall Islands,Oceania,Oceania,Micronesia,Northern,36282.0,8489.06,8
+Martinique,Americas,Americas,Caribbean,Northern,,,1
+Mauritania,Africa,Africa,Western Africa,Northern,5315065.0,2197.51,11
+Mauritius,Africa,Africa,Eastern Africa,Southern,1243741.0,12991.29,2
+Mayotte,Africa,Africa,Eastern Africa,Southern,,,1
+Mexico,Americas,Americas,North America,Northern,131946900.0,13889.23,84
+Micronesia,Oceania,Oceania,Micronesia,Northern,113683.0,4414.01,4
+Midway Islands,,,,Northern,,,1
+Moldova,Europe,Europe,Eastern Europe,Northern,2360527.0,8621.72,5
+Mongolia,Asia,Asia,Eastern Asia,Northern,3568978.0,7108.23,13
+Montenegro,Europe,Europe,Southeast Europe,Northern,623129.0,14816.84,2
+Montserrat,Americas,Americas,Caribbean,Northern,,,1
+Morocco,Africa,Africa,Northern Africa,Northern,38430770.0,4672.47,22
+Mozambique,Africa,Africa,Eastern Africa,Southern,35631653.0,626.91,19
+Myanmar,Asia,Asia,South-Eastern Asia,Northern,54850648.0,1488.88,1
+Namibia,Africa,Africa,Southern Africa,Southern,3092816.0,4875.93,18
+Nauru,Oceania,Oceania,Micronesia,Southern,12025.0,14639.5,1
+Nepal,Asia,Asia,Southern Asia,Northern,29618118.0,1535.88,34
+Netherlands,Europe,Europe,Western Europe,Northern,18087633.0,73683.92,26
+Netherlands Antilles,,,,Northern,,,5
+New Caledonia,Oceania,Oceania,Melanesia,Southern,295333.0,29213.19,11
+New Zealand,Oceania,Oceania,Australia and New Zealand,Southern,5324700.0,49591.04,60
+Nicaragua,Americas,Americas,Central America,Northern,7007502.0,3173.34,13
+Niger,Africa,Africa,Western Africa,Northern,27917831.0,775.35,7
+Nigeria,Africa,Africa,Western Africa,Northern,237527782.0,1224.25,28
+Niue,Oceania,Oceania,Polynesia,Southern,,,1
+Norfolk Island,Oceania,Oceania,Australia and New Zealand,Southern,,,1
+North Korea,Asia,Asia,Eastern Asia,Northern,26571036.0,,5
+Northern Mariana Islands,Oceania,Oceania,Micronesia,Northern,43541.0,23785.75,3
+Norway,Europe,Europe,Northern Europe,Northern,5610870.0,94594.19,63
+Oman,Asia,Asia,Western Asia,Northern,5494691.0,19947.4,8
+Pakistan,Asia,Asia,Southern Asia,Northern,255219554.0,1595.91,54
+Palau,Oceania,Oceania,Micronesia,Northern,17663.0,19532.36,1
+Palestine,Asia,Asia,Western Asia,Northern,5413596.0,3171.11,1
+Panama,Americas,Americas,Central America,Northern,4571189.0,19789.73,13
+Papua New Guinea,Oceania,Oceania,Melanesia,Southern,10762817.0,3019.53,35
+Paraguay,Americas,Americas,South America,Southern,7013078.0,7026.62,9
+Peru,Americas,Americas,South America,Southern,34576665.0,9684.41,43
+Philippines,Asia,Asia,South-Eastern Asia,Northern,116786962.0,4170.72,71
+Poland,Europe,Europe,Central Europe,Northern,36435861.0,28419.58,41
+Portugal,Europe,Europe,Southern Europe,Northern,10804871.0,32081.81,35
+Puerto Rico,Americas,Americas,Caribbean,Northern,3184835.0,40620.15,10
+Qatar,Asia,Asia,Western Asia,Northern,2972215.0,72524.91,3
+Reunion,,,,Southern,,,3
+Romania,Europe,Europe,Southeast Europe,Northern,19020271.0,22537.95,20
+Russia,Europe,Europe,Eastern Europe,Northern,143513328.0,17546.61,264
+Rwanda,Africa,Africa,Eastern Africa,Southern,14569341.0,1123.74,3
+Saint Helena,,,,Southern,,,1
+Saint Kitts and Nevis,Americas,Americas,Caribbean,Northern,46922.0,25223.03,2
+Saint Lucia,Americas,Americas,Caribbean,Northern,180149.0,14745.82,2
+Saint Pierre and Miquelon,Americas,Americas,North America,Northern,,,2
+Saint Vincent and the Grenadines,Americas,Americas,Caribbean,Northern,99924.0,12561.77,5
+Samoa,Oceania,Oceania,Polynesia,Southern,219306.0,5872.78,3
+Sao Tome and Principe,,,,Northern,,,2
+Saudi Arabia,Asia,Asia,Western Asia,Northern,36973555.0,34536.66,45
+Senegal,Africa,Africa,Western Africa,Northern,18931966.0,1954.71,11
+Serbia,Europe,Europe,Southeast Europe,Northern,6549143.0,15262.05,6
+Seychelles,Africa,Africa,Eastern Africa,Southern,122730.0,19449.38,8
+Sierra Leone,Africa,Africa,Western Africa,Northern,8819794.0,846.3,7
+Singapore,Asia,Asia,South-Eastern Asia,Northern,6111175.0,98813.98,6
+Slovakia,Europe,Europe,Central Europe,Northern,5413813.0,28543.67,8
+Slovenia,Europe,Europe,Central Europe,Northern,2130986.0,37376.22,5
+Solomon Islands,Oceania,Oceania,Melanesia,Southern,838645.0,2086.19,24
+Somalia,Africa,Africa,Eastern Africa,Northern,19654739.0,661.17,9
+South Africa,Africa,Africa,Southern Africa,Southern,64747319.0,6597.71,99
+South Korea,Asia,Asia,Eastern Asia,Northern,51684564.0,36226.97,29
+South Sudan,Africa,Africa,Middle Africa,Northern,12188788.0,1080.15,3
+Spain,Europe,Europe,Southern Europe,Northern,49355143.0,38627.25,64
+Sri Lanka,Asia,Asia,Southern Asia,Northern,21756000.0,5002.08,12
+Sudan,Africa,Africa,Northern Africa,Northern,51662147.0,1164.54,18
+Suriname,Americas,Americas,South America,Northern,639850.0,7069.87,23
+Svalbard,,,,Northern,,,2
+Swaziland,,,,Southern,,,2
+Sweden,Europe,Europe,Northern Europe,Northern,10596620.0,63133.21,77
+Switzerland,Europe,Europe,Western Europe,Northern,9092436.0,114769.01,43
+Syria,Asia,Asia,Western Asia,Northern,25620427.0,1056.78,6
+Taiwan,Asia,Asia,Eastern Asia,Northern,,,25
+Tajikistan,Asia,Asia,Central Asia,Northern,10786734.0,1637.25,4
+Tanzania,Africa,Africa,Eastern Africa,Southern,70545865.0,1318.82,29
+Thailand,Asia,Asia,South-Eastern Asia,Northern,71619863.0,8056.56,50
+Togo,Africa,Africa,Western Africa,Northern,8591626.0,1383.9,4
+Tonga,Oceania,Oceania,Polynesia,Southern,103742.0,6547.19,6
+Trinidad and Tobago,Americas,Americas,Caribbean,Northern,1367764.0,18967.27,2
+Tunisia,Africa,Africa,Northern Africa,Northern,12348573.0,4656.64,13
+Turkey,,,,Northern,,,76
+Turkmenistan,Asia,Asia,Central Asia,Northern,7618847.0,6540.18,5
+Turks and Caicos Islands,Americas,Americas,Caribbean,Northern,46855.0,37506.78,6
+Tuvalu,Oceania,Oceania,Polynesia,Southern,9492.0,6041.45,1
+Uganda,Africa,Africa,Eastern Africa,Northern,51384894.0,1206.3,12
+Ukraine,Europe,Europe,Eastern Europe,Northern,38980376.0,5865.88,39
+United Arab Emirates,Asia,Asia,Western Asia,Northern,11513149.0,50273.51,17
+United Kingdom,Europe,Europe,Northern Europe,Northern,69487000.0,57601.96,167
+United States,Americas,Americas,North America,Northern,341784857.0,90026.52,1512
+Uruguay,Americas,Americas,South America,Southern,3384688.0,25215.82,11
+Uzbekistan,Asia,Asia,Central Asia,Northern,37053428.0,3968.27,13
+Vanuatu,Oceania,Oceania,Melanesia,Southern,335169.0,4038.74,29
+Venezuela,Americas,Americas,South America,Northern,28516896.0,3494.81,57
+Vietnam,Asia,Asia,South-Eastern Asia,Northern,101598527.0,5065.99,25
+Virgin Islands,,,,Northern,,,3
+Wake Island,,,,Northern,,,1
+Wallis and Futuna,Oceania,Oceania,Polynesia,Southern,,,2
+West Bank,,,,Northern,,,1
+Western Sahara,Africa,Africa,Northern Africa,Northern,,,3
+Yemen,Asia,Asia,Western Asia,Northern,41773878.0,633.89,11
+Zambia,Africa,Africa,Eastern Africa,Southern,21913874.0,1317.88,13
+Zimbabwe,Africa,Africa,Eastern Africa,Southern,16950795.0,3021.43,16
