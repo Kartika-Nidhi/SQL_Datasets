@@ -31,3 +31,10 @@ This dataset transforms raw hospital operations data into a normalized Third Nor
 Structured across 7 interconnected tables—services, patients, admissions, staff, staff_schedules, weekly_service_metrics, and service_events—it eliminates data redundancy and enforces clear primary-to-foreign key relationships across clinical departments, patient encounters, staffing rosters, and weekly ward performance.
 
 Kaggle Link: https://www.kaggle.com/datasets/kartikanidhi/normalized-hospital-management-database
+
+
+# 5. Normalized Global Airport Network & Connectivity Dataset
+
+This dataset contains a normalized relational representation of global airport network data organized into four linked tables: countries, top_airlines, airports, and airport_network_metrics. It is structured for SQL analytics, network centrality exploration, geospatial visualization, and hub-classification modeling without duplicating country-level attributes across every airport record.
+
+Kaggle Link: https://www.kaggle.com/datasets/kartikanidhi/global-airport-network-and-connectivity-dataset/data?select=airport_network
